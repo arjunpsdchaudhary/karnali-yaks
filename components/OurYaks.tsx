@@ -28,8 +28,8 @@ const OurYaks = () => {
     },
     {
       id: 2,
-      name: "deepak",
-      surname: "dumre",
+      name: "arjun",
+      surname: "gharti",
       role: "Wicket Keeper",
       matchesPlayed: 60,
       totalRuns: 0,
@@ -37,16 +37,16 @@ const OurYaks = () => {
     },
     {
       id: 3,
-      name: "helo",
-      surname: "dumre",
-      role: "Wicket Keeper",
+      name: "nandan",
+      surname: "yadav",
+      role: "Bowler",
       matchesPlayed: 0,
       totalRuns: 0,
       imageUrl: "/nandan.png",
     },
     {
       id: 4,
-      name: "man",
+      name: "deepak",
       surname: "dumre",
       role: "Wicket Keeper",
       matchesPlayed: 0,
@@ -69,13 +69,10 @@ const OurYaks = () => {
   };
 
   return (
-    <div className="w-full flex justify-center p-20">
-      <div
-        className="w-[96vw] lg:w-[88vw]  gap-10  overflow-hidden"
-        id="ouryaks"
-      >
+    <div className="w-full flex justify-center lg:p-20 p-4 ">
+      <div className="w-full lg:w-full flex flex-col gap-20  overflow-hidden" id="ouryaks">
         <div className="flex justify-between ">
-          <p className="font-sans lg:text-[40px] text-[20px] tracking-[0px] capitalize">
+          <p className="font-sans lg:text-[40px] text-[20px] tracking-normal capitalize">
             OUR YAKS
           </p>
           <div className="flex lg:w-[93.33px] w-[46px] lg:h-10 h-5 lg:gap-[13.33px] gap-[6px]">
@@ -97,7 +94,7 @@ const OurYaks = () => {
         <div
           className={twMerge(
             clsx(
-              "flex w-full lg:gap-[49.24px] gap-[25px]",
+              "flex w-full lg:gap-[49.24px] gap-4",
               `-translate-x-[${index * 33}%]`,
             ),
           )}

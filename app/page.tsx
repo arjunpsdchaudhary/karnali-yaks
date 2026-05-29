@@ -14,6 +14,7 @@ import Link from "next/link";
 import Logo from "@/public/karnali-yaks-logo.svg";
 import Shop from "@/public/shop-logo.svg";
 import CardCarousel from "@/components/ui/CardCarousel";
+import NavMobile from "@/components/ui/NavMobile";
 
 export default function Home() {
   const team1 = {
@@ -28,10 +29,8 @@ export default function Home() {
   };
   const overs = 18;
   return (
-    <div className="flex flex-col items-center justify-center relative">
-      <div className="absolute  w-full flex justify-center">
-        <Navbar />
-      </div>
+    <div className="w-full flex flex-col items-center justify-center relative overflow-hidden">
+      <Navbar />
 
       <Hero />
 

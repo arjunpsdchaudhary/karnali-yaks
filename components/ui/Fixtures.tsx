@@ -17,14 +17,14 @@ type Props = {
 };
 const Fixtures = ({ team1, team2, overs }: Props) => {
   return (
-    <div className="w-full flex justify-center p-16 bg-[hsla(224,64%,33%,1)]">
-      <div className=" w-screen flex flex-col items-center lg:gap-[20px] gap-2 relative px-4">
-        <CircleArrowLeft className="absolute bottom-1/3 left-0 z-100 hover:text-blue-300" />
-        <CircleArrowRight className="absolute bottom-1/3 right-0 hover:text-blue-300" />
-        <p className="w-full lg:h-[49px] tracking-[0px] leading-[100%] text-center lg:text-[40px]">
+    <div className="w-full flex justify-center p-8 lg:p-16 bg-[hsla(224,64%,33%,1)]">
+      <div className=" w-screen flex flex-col items-center lg:gap-5 gap-4 relative px-10 ">
+        <CircleArrowLeft className="absolute bottom-1/3 left-0 z-100 hover:text-blue-300 hover:scale-104" />
+        <CircleArrowRight className="absolute bottom-1/3 right-0 hover:text-blue-300 hover:scale-104" />
+        <p className="w-full lg:h-[49px] tracking-[0px] leading-[100%] text-center lg:text-[40px] hover:scale-104">
           FIXTURES
         </p>
-        <div className="flex items-center w-[80vw] lg:h-[189.4px] h-[120px] skew-x-[-20deg] rounded-[16px] bg-linear-to-b from-[hsla(46,83%,77%,1)] to-[hsla(33,72%,49%,1)]">
+        <div className="flex items-center w-[80vw] lg:h-[189.4px] h-[120px] skew-x-[-20deg] rounded-[16px] bg-linear-to-b from-[hsla(46,83%,77%,1)] to-[hsla(33,72%,49%,1)] hover:scale-104">
           <div className="flex items-center w-[80vw] h-[150px] lg:gap-[180px] gap-2 skew-x-[20deg] mx-2 lg:mx-[100px] ">
             <VersusCard overs={overs} {...team1} />
             <div className="flex lg:w-[85.76px] lg:h-[150px] w-[60px] h-[50px] relative ">

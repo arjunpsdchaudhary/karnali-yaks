@@ -1,21 +1,19 @@
 import React from "react";
 import SponserCard from "./ui/SponserCard";
-import { title } from "process";
 
 const Sponser = () => {
   return (
-    // <div className="w-full h-[1000px] ">
-    //   <p>dkjsfjlkdjflkjdklfjsdklfjklsdjfkl</p>
-    // </div>
-    <div className=" flex items-center justify-center w-full h-[220px] bg-linear-to-b from-[hsla(33,72%,49%,1)] to-[hsla(46,83%,77%,1)] ">
-      <div className="flex items-center justify-center w-full h-[132px] gap-[56px] bg-blend-color">
+    <div className="w-full overflow-x-auto scrollbar-hide bg-linear-to-b from-[hsla(33,72%,49%,1)] to-[hsla(46,83%,77%,1)]">
+      <div className="flex min-w-max items-center gap-2 lg:gap-4 px-4 py-4 md:w-full md:justify-between">
         {[
           { title: "OFFICIAL MAIN SPONSOR", imageUrl: "/sponser1.png" },
-          { title: "OFFICIAL MAIN SPONSOR", imageUrl: "/sponser1.png" },
-          { title: "OFFICIAL MAIN SPONSOR", imageUrl: "/sponser1.png" },
-          { title: "OFFICIAL MAIN SPONSOR", imageUrl: "/sponser1.png" },
-        ].map(({ title, imageUrl,  }) => (
-          <SponserCard title={title} imageUrl={imageUrl} key={title} />
+          { title: "OFFICIAL MAIN SPONSOR", imageUrl: "/sponser2.png" },
+          { title: "OFFICIAL MAIN SPONSOR", imageUrl: "/sponser3.png" },
+          { title: "OFFICIAL MAIN SPONSOR", imageUrl: "/sponser4.png" },
+        ].map(({ title, imageUrl }, index) => (
+          <div key={index} className="shrink-0">
+            <SponserCard title={title} imageUrl={imageUrl} />
+          </div>
         ))}
       </div>
     </div>

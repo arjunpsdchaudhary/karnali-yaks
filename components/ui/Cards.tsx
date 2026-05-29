@@ -27,13 +27,13 @@ const Cards = ({
     <div
       className={twMerge(
         clsx(
-          "lg:w-[404.5px] w-[120px] lg:rounded-tl-[16px] rounded-tl-xl rounded-tr-xl rounded-tr-[16px] ",
+          "lg:w-[404.5px] w-30 lg:h-131.75 lg:rounded-tl-2xl rounded-tl-xl rounded-tr-2xl ",
           selected && "bg-[hsla(0,0%,100%,1)]",
         ),
       )}
     >
-      <div className="lg:h-[496.73px] h-[100px] relative overflow-hidden ">
-        <img src={imageUrl} alt={imageUrl} className="" />
+      <div className="lg:h-[468px] h-[100px] relative overflow-hidden ">
+        <img src={imageUrl} alt={imageUrl} className="hover:scale-105" />
         {selected && (
           <div className="flex flex-col lg:w-[155.55px] w-[76px] lg:h-[137.31px] h-[70px] absolute lg:top-[35.17px] top-[8px] lg:left-[35.17px] left-1 lg:gap-[25.17px] gap-1 ">
             <div className="flex flex-col">
@@ -58,7 +58,7 @@ const Cards = ({
       <div
         className={twMerge(
           clsx(
-            "flex justify-between items-center lg:h-[64.1px] h-[32px] border-y-[0.5px] lg:text-[28px] text-[12px] ",
+            "flex justify-between items-center lg:h-[64.1px] h-8 border-y-[0.5px] lg:text-[26px] text-[12px] ",
           ),
           selected && "bg-primary",
         )}

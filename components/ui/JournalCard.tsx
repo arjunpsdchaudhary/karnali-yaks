@@ -6,7 +6,7 @@ type journalCard = {
 }
 const JournalCard = ({imgUrl, date, description}:journalCard) => {
   return (
-    <div className="w-[421.33px] h-[334.75px] rounded-[16px] border border-[hsla(224,64%,33%,0.5)] bg-[hsla(225,71%,26%,1)] overflow-hidden">
+    <div className="w-100 h-[334.75px] rounded-2xl border border-[hsla(224,64%,33%,0.5)] bg-[hsla(225,71%,26%,1)] overflow-hidden hover:scale-104 hover:border-white">
       <img
         src={imgUrl}
         alt=""

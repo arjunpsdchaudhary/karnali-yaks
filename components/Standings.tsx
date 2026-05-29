@@ -6,14 +6,14 @@ import { twMerge } from "tailwind-merge";
 const Standings = () => {
   const [selected, setSelected] = useState<number | null>(null);
   return (
-    <div className=" flex flex-col w-full  lg:gap-10 p-[4px] lg:p-[64px]">
-      <div className=" w-full gap-8 flex flex-col">
+    <div className=" flex flex-col w-full  lg:gap-10 p-4 lg:p-[64px]">
+      <div className=" w-full lg:gap-8 gap-2 flex flex-col">
         <div className="flex justify-center ">
-          <p className="lg:text-[40px] text-[20px] font-light">STANDINGS</p>
+          <p className="lg:text-[40px] text-[20px] font-light hover:scale-104">STANDINGS</p>
         </div>
         <table className="w-full rounded-[16px] bg-[hsla(224,64%,33%,1)] text-[hsla(0,0%,100%,1)]">
           <thead className=" border-b-[2px] border-[hsla(0,0%,100%,1)]">
-            <tr className="lg:h-[65px] h-[30px] lg:py-[25px] py-[12px] lg:px-[16px] px-[8px] text-[8px] lg:text-[12px]">
+            <tr className="lg:h-[65px] h-[30px] lg:py-[25px] py-[12px] lg:px-[16px] px-[8px] text-[8px] lg:text-[12px] hover:scale-104">
               <th className="lg:w-[432px]">TEAM</th>
               <th>PLAYED</th>
               <th>WON</th>
@@ -25,12 +25,12 @@ const Standings = () => {
             </tr>
           </thead>
 
-          <tbody>
+          <tbody >
             {["", "", "", ""].map((standing, index) => (
               <tr
                 className={twMerge(
                   clsx(
-                    "w-full   border-[hsla(225,78%,21%,1)] border-b-[1px] text-[6px] lg:text-[20px]",
+                    "w-full   border-[hsla(225,78%,21%,1)] border-b-[1px] text-[6px] lg:text-[20px] hover:scale-102 hover:bg-yellow-300",
                     selected == index &&
                       "bg-[hsla(45,93%,47%,0.1)] text-[hsla(45,93%,47%,1)]",
                   ),
@@ -38,7 +38,7 @@ const Standings = () => {
                 key={index}
                 onClick={() => setSelected(index)}
               >
-                <td className="lg:py-[24px] py-[12px] lg:px-[16px] px-[8px] lg:gap-[16px] gap-[8px] flex items-center justify-center">
+                <td className="lg:py-[24px] py-[12px] lg:px-[16px] px-[8px] lg:gap-[16px] gap-[8px] flex items-center justify-center ">
                   <img
                     src="/image.png"
                     alt=""
